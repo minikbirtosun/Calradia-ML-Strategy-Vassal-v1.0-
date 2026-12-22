@@ -1,0 +1,11 @@
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Exclude TaleWorlds Native game assets & third-party Module System archives
+module_system.zip
+module_system_raw/
+dist/
+*.sav
+*.zip

@@ -1,0 +1,1 @@
+"""Warband Strategy AI package."""
